@@ -1,1 +1,91 @@
+# 1. System Information
+------|------
 
+| Operating System: Windows 11
+| CPU: AMD Ryzen 7 7445HS / Radeon 740M Graphics
+| RAM: 16 GB 
+| Storage: 512 GB SSD (447 GB usable)
+| GPU 0: NVIDIA GeForce RTX 4050 
+| GPU 1: AMD Radeon 740M 
+| Wireless Adapter: MediaTek Wi-Fi 6 Wireless LAN Card 
+
+# 2. Hardware Observations
+------|------
+
+## CPU (Central Processing Unit)
+The CPU processes instructions and performs calculations required to run applications.
+
+## RAM (Random Access Memory)
+RAM temporarily stores data and instructions that active applications need to access quickly.
+
+## GPU (Graphics Processing Units)
+**NVIDIA GeForce RTX 4050**
+- Dedicated GPU.
+- Handles demanding graphics workloads.
+
+**AMD Radeon 740M**
+- Integrated GPU.
+- Handles everyday graphics and display tasks efficiently.
+
+## Storage
+The system uses a 512 GB SSD.
+
+# 3. Windows Troubleshooting Exercises
+------|------
+
+## Scenario A: Slow Computer
+
+**Initial diagnostic tool:** Task Manager.
+**Resources to inspect:**
+- CPU utilization
+- RAM utilization
+- Disk activity
+
+**Possible causes:**
+- High memory consumption.
+- Excessive CPU utilization.
+- Heavy disk activity.
+- Too many background applications.
+
+**Troubleshooting approach:**
+Inspect resource usage, identify demanding processes, investigate their purpose, and verify performance after appropriate corrective action.
+
+## Scenario B: Keyboard Failure
+
+**Initial investigation:**
+- Check physical connections and power between both devices
+- Test the keyboard on another device.
+- Test another keyboard on the original computer.
+- Inspect Device Manager.
+
+**Important concept** 
+
+Substitution testing helps isolate whether a problem originates from the keyboard or the computer.
+
+## Scenario C: Low Storage
+
+**Initial diagnostic tool:** Windows Settings > System > Storage.
+
+**Investigation:**
+- Inspect installed applications.
+- Review temporary files.
+- Examine other storage categories.
+- Identify large files and folders.
+
+# 4. Key Concepts Learned
+------|------
+
+- Hardware vs. software
+- CPU, RAM and GPU functions
+- SSD storage
+- Device Manager
+- Task Manager
+- Resource bottlenecks
+- Substitution testing
+- Windows storage management
+- Systematic troubleshooting
+
+# 5. Reflection
+------|------
+
+When troubleshooting; it is important to keep a level head and think/observe the problem then take/use appropriate action/tools rather than blindly guessing how to solve. For that it is important to get comfortable with the different tools provided and understand how and when to use them correctly.
