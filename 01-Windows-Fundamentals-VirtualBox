@@ -1,1 +1,24 @@
-01-Windows-Fundamentals
+# 1. System Information
+------|------
+
+| Operating System: Windows 11
+| CPU: AMD Ryzen 7 7445HS / Radeon 740M Graphics
+| RAM: 8 GB 
+| Storage: Emulated 78.7 GB usable HDD
+| GPU : Microsoft Basic Display Adapter
+| Wireless Adapter: Intel(R) PRO/1000 MT Desktop Adapter 
+
+# 2. Hardware Observations
+------|------
+
+## CPU (Central Processing Unit)
+The CPU lists the same CPU as the physical device while using only 2 out of the 6 cores from the main device. The base speed is the same 3.2GHz.
+
+## RAM (Random Access Memory)
+There is an 8GB / 16 of RAM allocated to the VM.
+
+## GPU (Graphics Processing Units)
+No dedicated VRAM is installed.
+
+## Storage
+The system is placed on a 512GB SSD and uses a 80GB space that was allocated to it. 
